@@ -1,8 +1,8 @@
 {
-  "name": "U-Santé & Nature — Pro V11",
+  "name": "U-Santé & Nature — Pro V12",
   "short_name": "U-Santé Pro",
   "description": "Gestion de stock, ventes et commandes — U-Santé & Nature",
-  "start_url": "./U-Sante-Nature-Pro-V11.html",
+  "start_url": "./U-Sante-Nature-Pro-V12.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
