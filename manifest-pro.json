@@ -1,0 +1,16 @@
+{
+  "name": "U-Santé & Nature Pro",
+  "short_name": "U-Santé Pro",
+  "start_url": "./U-Sante-Nature-Pro-V12.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080c09",
+  "theme_color": "#080c09",
+  "lang": "fr",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
